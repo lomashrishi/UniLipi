@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+<title>UniLipi • Krishna-inspired peacock quill and tricolour</title>
+<defs>
+<linearGradient id="indigo" x1="0%" y1="0%" x2="80%" y2="100%">
+<stop offset="0" stop-color="#173d72"/><stop offset="1" stop-color="#081e46"/>
+</linearGradient>
+<linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="75%">
+<stop offset="0" stop-color="#fff3a5"/><stop offset="1" stop-color="#f3a32b"/>
+</linearGradient>
+</defs>
+<rect x="2" y="2" width="252" height="252" rx="54" fill="url(#indigo)"/>
+<path fill="#fffdf5" d="M32 78H72V152C72 203 170 203 170 152V102H210V151C210 250 32 250 32 151Z"/>
+<path fill="#2dd4ac" d="M120 114C69 95 76 49 120 17C167 52 165 96 120 114Z"/>
+<circle cx="120" cy="70" r="24" fill="#ffd06c"/>
+<circle cx="120" cy="70" r="13" fill="#132f63"/>
+<path fill="#ffbc47" d="M120 102L146 127L120 173L93 127Z"/>
+</svg>

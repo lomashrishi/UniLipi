@@ -1,0 +1,40 @@
+# Python environments and caches
+.venv/
+.buildenv/
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.pytest_cache/
+
+# Local toolchain, installer artwork and build outputs
+/compiler/
+/build/
+/dist/
+/release/
+*.spec
+*.log
+*.exe
+*.dll
+*.obj
+*.pdb
+*.zip
+/badge.bmp
+/wizard.bmp
+
+# Private materials and licensed fonts
+.env
+.env.*
+*.pfx
+*.p12
+*.key
+*.pem
+*.ttf
+*.otf
+/fonts/*
+!/fonts/README.txt
+
+# Editor and Windows files
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini

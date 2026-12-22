@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+<title>UniLipi • Krishna-inspired peacock quill and tricolour</title>
+<defs>
+<linearGradient id="indigo" x1="0%" y1="0%" x2="80%" y2="100%">
+<stop offset="0" stop-color="#173d72"/><stop offset="1" stop-color="#081e46"/>
+</linearGradient>
+<linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="75%">
+<stop offset="0" stop-color="#fff3a5"/><stop offset="1" stop-color="#f3a32b"/>
+</linearGradient>
+</defs>
+<rect x="2" y="2" width="252" height="252" rx="54" fill="url(#indigo)"/>
+<path fill="#fffdf5" d="M32 78H72V152C72 203 170 203 170 152V102H210V151C210 250 32 250 32 151Z"/>
+<path fill="#18b49b" d="M117 113C69 99 54 44 126 18Q127 30 135 38Q146 51 148 65L157 51Q158 100 117 113Z"/>
+<path fill="#70e6c7" d="M115 109Q67 95 77 50Q80 80 100 82Q100 96 115 109Z"/>
+<path fill="url(#gold)" d="M118 102C91 93 86 61 119 39C150 62 144 91 118 102Z"/>
+<ellipse cx="118" cy="73" rx="17" ry="19" fill="#1166af"/>
+<path fill="#101c53" d="M117 85C103 86 102 64 117 60Q114 70 129 70Q131 84 117 85Z"/>
+<path fill="url(#gold)" d="M118 96L146 124L120 173L91 124Z"/>
+<circle cx="119" cy="126" r="7" fill="#102c54"/>
+<path stroke="#102c54" stroke-width="4" d="M119 126L120 174"/>
+<g transform="translate(48 3) scale(.8)"><rect x="145" y="28" width="90" height="60" fill="#fff"/>
+<path fill="#ff9933" d="M145 28H235V48H145Z"/>
+<path fill="#138808" d="M145 68H235V88H145Z"/>
+<g fill="none" stroke="#000080" transform="translate(190 58) scale(.69) translate(-190 -58)">
+<circle cx="190" cy="58" r="13" stroke-width="1.7"/>
+<path transform="rotate(0 190 58)" d="M190 58V45" />
+<path transform="rotate(15 190 58)" d="M190 58V45" />
+<path transform="rotate(30 190 58)" d="M190 58V45" />
+<path transform="rotate(45 190 58)" d="M190 58V45" />
+<path transform="rotate(60 190 58)" d="M190 58V45" />
+<path transform="rotate(75 190 58)" d="M190 58V45" />
+<path transform="rotate(90 190 58)" d="M190 58V45" />
+<path transform="rotate(105 190 58)" d="M190 58V45" />
+<path transform="rotate(120 190 58)" d="M190 58V45" />
+<path transform="rotate(135 190 58)" d="M190 58V45" />
+<path transform="rotate(150 190 58)" d="M190 58V45" />
+<path transform="rotate(165 190 58)" d="M190 58V45" />
+<path transform="rotate(180 190 58)" d="M190 58V45" />
+<path transform="rotate(195 190 58)" d="M190 58V45" />
+<path transform="rotate(210 190 58)" d="M190 58V45" />
+<path transform="rotate(225 190 58)" d="M190 58V45" />
+<path transform="rotate(240 190 58)" d="M190 58V45" />
+<path transform="rotate(255 190 58)" d="M190 58V45" />
+<path transform="rotate(270 190 58)" d="M190 58V45" />
+<path transform="rotate(285 190 58)" d="M190 58V45" />
+<path transform="rotate(300 190 58)" d="M190 58V45" />
+<path transform="rotate(315 190 58)" d="M190 58V45" />
+<path transform="rotate(330 190 58)" d="M190 58V45" />
+<path transform="rotate(345 190 58)" d="M190 58V45" />
+</g></g></svg>

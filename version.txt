@@ -1,0 +1,12 @@
+VSVersionInfo(
+ ffi=FixedFileInfo(filevers=(4,0,0,0),prodvers=(4,0,0,0),mask=0x3f,flags=0,OS=0x40004,fileType=1,subtype=0,date=(0,0)),
+ kids=[StringFileInfo([StringTable('040904B0',[
+ StringStruct('CompanyName','Lomash Rishi'),
+ StringStruct('FileDescription','UniLipi All-in-One • Offline Indic typing'),
+ StringStruct('FileVersion','4.0.0.0'),
+ StringStruct('InternalName','UniLipi'),
+ StringStruct('OriginalFilename','UniLipi_All_In_One.exe'),
+ StringStruct('ProductName','UniLipi All-in-One'),
+ StringStruct('ProductVersion','4.0 Ultimate'),
+ StringStruct('Comments','Developed by Lomash Rishi | devrx200@gmail.com')
+ ])]),VarFileInfo([VarStruct('Translation',[1033,1200])])])
