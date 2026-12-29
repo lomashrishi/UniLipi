@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://lomashrishi.github.io/UniLipi/sitemap.xml
